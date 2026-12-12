@@ -4,7 +4,7 @@ extends EditorPlugin
 const QRDialog = preload("res://addons/android_qr_adb/qr_dialog.gd")
 
 var _toolbar_btn: Button
-var _dialog: AcceptDialog
+var _dialog: AcceptDialog 
 
 
 func _enter_tree() -> void:
